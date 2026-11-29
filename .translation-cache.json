@@ -784,10 +784,10 @@
       ]
     },
     "_pages/Home.md": {
-      "fingerprint": "a2b8f8745d54f0dfd14545b20f379c25f140ede54a85b1fb26f55ded78d3894e",
-      "sourceHash": "8987077d6fe728a6808e949b73425f5026577e6e1fdef68982c7a804764f740c",
+      "fingerprint": "da6455c0a2576e5e56409809dd555e48988263f58032e076063db61c0737feff",
+      "sourceHash": "9851af00af958c9f751d503f33f8a5d0996e1f091e9ad09727d5438929f0a564",
       "target": "_en_pages/Home.md",
-      "frontMatterSourceHash": "6a0bf3ee6441ec11168f46802751c3b5236d2828758ae1afbd5d3b9221c85514",
+      "frontMatterSourceHash": "7dd8bfce5b6b7aa6eb11d50e9cecf0eb7556734fc9f87c66d8c1617237e4d43d",
       "bodyBlockSourceHashes": [
         "f04ab0763b9b2bbf32a9d03888d4bf3f75918465ec4235c75dce2919562d947a"
       ]
