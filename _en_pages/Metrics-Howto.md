@@ -97,7 +97,7 @@ Please do not upload the data more than once per hour in order to avoid generati
 To transfer measured values from Home Assistant every hour, add the following configuration to `configuration.yaml`.
 Since ems-esp supports different entity ID formats in MQTT Discovery, the configurations adapted for the different versions are provided below.
 
-You can find your version in the ems-esp interface under `Settings` &rarr; `MQTT` &rarr; `MQTT-Discovery` &rarr; `Entity ID format`. Select the tab matching your version:
+You can find your version in the ems-esp interface under `Settings` &rarr; `MQTT` &rarr; `MQTT Discovery` &rarr; `Entity ID format`. If you use the [Bosch/Buderus Home Comfort](https://github.com/SoftwareSchmied/ha-bosch-buderus-heating) integration instead of ems-esp, use the “Bosch/Buderus Home Comfort Integration” tab. Select the tab that matches your version:
 
 {% include tabs id="home-assistant-tabs" %}
 
@@ -153,6 +153,41 @@ rest_command:
 ```
 
 {% endraw %}
+
+{% include endtab %}
+{% include tab id="home-comfort" title="Bosch/Buderus Home Comfort integration" %}
+
+Prerequisite: The integration displays the energy meters of your heat pump.
+
+Replace `DEIN_GERAET` with the device name of your system as it appears in the entity IDs (for example, `buderus_k40`).
+You can find it under `Settings` &rarr; `Devices & Services` &rarr; `Entities` by searching for `heat_pump_total_heat_produced`: The part between `sensor.` and `_heat_pump_total_heat_produced` is your device name.
+
+{% raw %}
+
+```yaml
+rest_command:
+  send_heatpump_metrics:
+    url: "https://heatpump-metrics-proxy.vercel.app/api/proxy"
+    method: POST
+    headers:
+      Content-Type: "application/json"
+    payload: >
+      {
+        "api_key": ".......",
+        "heating_id": ".......",
+        "thermal_energy_kwh": "{{ states('sensor.DEIN_GERAET_heat_pump_total_heat_produced') }}",
+        "electrical_energy_kwh": "{{ states('sensor.DEIN_GERAET_heat_pump_total_total_electricity_consumption') }}",
+        "thermal_energy_heating_kwh": "{{ states('sensor.DEIN_GERAET_heat_pump_heating_heat_produced') }}",
+        "electrical_energy_heating_kwh": "{{ states('sensor.DEIN_GERAET_heat_pump_heating_total_electricity_consumption') }}",
+        "outdoor_temperature_c": "{{ states('sensor.DEIN_GERAET_system_outdoor_temperature') }}",
+        "flow_temperature_c": "{{ states('sensor.DEIN_GERAET_heat_pump_supply_temperature') }}"
+      }
+```
+
+{% endraw %}
+
+The power consumption includes the compressor and electric backup heater. The flow temperature is that of the heating circuit (T0).
+The values come from the local access or from the cloud, depending on what is configured; the entities remain the same.
 
 {% include endtab %}
 {% include endtabs %}
