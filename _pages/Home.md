@@ -44,6 +44,13 @@ feature_row:
     url: "/links/"
     btn_class: "btn--primary"
     btn_label: "Links und Ressourcen ansehen"
+  - alt: "Illustration mit Wärmepumpe, Keksausstecher und Schraubendreher"
+    image_path: /assets/images/home-diy-hardware.jpg
+    title: "DIY & Hardware"
+    excerpt: "Projekte zum Nachbauen rund um die Wärmepumpe"
+    url: "/diy-hardware/keksausstecher/"
+    btn_class: "btn--primary"
+    btn_label: "DIY-Projekte ansehen"
 ---
 
 {% include feature_row %}
