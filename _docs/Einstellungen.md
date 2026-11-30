@@ -1,7 +1,7 @@
 ---
-title: "Einstellungen: Heizkurve, Warmwasser, Zuheizer, ..."
-headline: "Einstellungen: Heizkurve, Warmwasser, Zuheizer, ..."
-excerpt: "Einstellungsübersicht für Bosch CS5800/6800i und Buderus WLW176/186i mit Heizkurve, Raumtemperatur, Warmwasser, Zirkulationspumpe und wichtigen Menüpunkten."
+title: "Wärmepumpe einstellen: Heizkurve und Warmwasser"
+headline: "Heizkurve, Warmwasser und weitere Einstellungen"
+excerpt: "Heizkurve und Warmwasser bei Bosch CS5800/6800i und Buderus WLW176/186i einstellen: Menüpfade für Raumtemperatur, Zirkulationspumpe und Zuheizer."
 permalink: /docs/einstellungen/
 toc: true
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Varianten, Leistung und COP"
+title: "Bosch- und Buderus-Wärmepumpen im Modellvergleich"
 headline: "Varianten"
-excerpt: "Bosch- und Buderus-Wärmepumpen im Vergleich: baugleiche Modelle CS5800i/WLW176i, CS6800i/WLW186i, CS8800i/WLW186i MBE+ und weitere."
+excerpt: "Welche Bosch- und Buderus-Wärmepumpen sind baugleich? Modellfamilien, Unterschiede, Heizleistung und COP im Überblick."
 permalink: /docs/varianten/
 toc: true
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Softwareversionen, Firmware und Stände"
+title: "Bosch/Buderus-Wärmepumpen: Firmware und Updates"
 headline: "Softwareversionen"
-excerpt: "Übersicht zu Softwareversionen und Firmware-Ständen der Bosch CS5800/6800i und Buderus WLW176/186i Wärmepumpen."
+excerpt: "Softwareversionen und Updates für Bosch CS5800/6800i und Buderus WLW176/186i: Was sich geändert hat, wo ihr den Softwarestand findet und wer das Update installiert."
 permalink: /docs/sw-versionen/
 toc: true
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Optimierungen: Effizienz, Verbrauch und Heizkurve"
 headline: "Optimierungen"
-excerpt: "Tipps zur Optimierung von Bosch CS5800/6800i und Buderus WLW176/186i für bessere Effizienz, niedrigeren Verbrauch und passende Heizkurven."
+excerpt: "Bosch CS5800/6800i und Buderus WLW176/186i optimieren: Heizkurve, Warmwasser, Zirkulationspumpe, Spreizung und Volumenströme."
 permalink: /docs/optimierungen/
 toc: true
 ---

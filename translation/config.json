@@ -41,6 +41,7 @@
       "sourceDirectory": "_pages",
       "targetDirectory": "_en_pages",
       "include": [
+        "DIY-Hardware-Keksausstecher.md",
         "Home.md",
         "Impressum.md",
         "Links.md",
@@ -54,6 +55,7 @@
         "Metrics.md": "en_metrics"
       },
       "targetPermalinkByFile": {
+        "DIY-Hardware-Keksausstecher.md": "/en/diy-hardware/cookie-cutter/",
         "Home.md": "/en/",
         "Impressum.md": "/en/legal-notice/",
         "Links.md": "/en/links/",
