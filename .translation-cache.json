@@ -22,10 +22,10 @@
       ]
     },
     "_docs/Einstellungen.md": {
-      "fingerprint": "dd9ac4c64ec79b31b3223bfe2540124ef50a6e6df9e16d32172324777327d529",
-      "sourceHash": "56a8c1ac7e3cbc6d35d127e2169c2de31816c540b3795615f628bf376b131d62",
+      "fingerprint": "698dc3b00c90f3c2ad07ceec297115349be2c8069e7542f97f81ba442b167e24",
+      "sourceHash": "d6ba1cea58b7761476a1031143a22228f3b7b2081787c387d3a79a53df33ff88",
       "target": "_en_docs/Einstellungen.md",
-      "frontMatterSourceHash": "cc957e3153d5384d1b29efc706adc0d3eddb9c66e9f6c4e9c875b9e890e61bdf",
+      "frontMatterSourceHash": "a4deba90bde2628844d07cb5b67a90bda8908442d90b6dc5f87ab8690d60fd38",
       "bodyBlockSourceHashes": [
         "05e9125f92e8c205f7af33080fd169f87b8799d356943efe31f4a0dfa32f18bd",
         "ff3715ae4ad50627b57ba0a14af94e84969c12b7130fb63e4c690a7be69f1c84",
@@ -168,10 +168,10 @@
       ]
     },
     "_docs/Optimierungen.md": {
-      "fingerprint": "c1eda422943e855f5cc1c79ae0840a0fb95730c379f2b9473920d11c48b28639",
-      "sourceHash": "a1d6d7dd15ce29b58179d3bf8ba2491b41fc76b4d41b1a49d2399fb05d8fad24",
+      "fingerprint": "45d826df8e2bf18c5fa9e7f4e134e5b625eb454147a7a6c2295981158814a481",
+      "sourceHash": "6730d49ed8825dac4d7482253077991a9fd9210052dc52f98fdfd1b2c99a7e9e",
       "target": "_en_docs/Optimierungen.md",
-      "frontMatterSourceHash": "fbb671497805dbf6bc379130007d56307910a3ef63ae7e845f86f6255557b2f2",
+      "frontMatterSourceHash": "5bf47a55cda161e9181f9572ae5860172b8bee60e6537067e005e7b6ab7cf26a",
       "bodyBlockSourceHashes": [
         "1252993ca9b3592b9a1d34da59d3c11a1a34d7e0b994151c153f1893b69d62c2",
         "28301ac9c22fb4b3aa4c3ea58859cd6ce331f6fd38959ff8ac259f80d0744d8d",
@@ -498,8 +498,8 @@
       ]
     },
     "_docs/Smarthome-homeassistant.md": {
-      "fingerprint": "05d595368f7d1d19a27028fc6866026bd385e640242ee2be25e9d082c627314f",
-      "sourceHash": "a618f7197c75bfde0181183c33ff841bc732b20427c892917f7f12897f8d00fa",
+      "fingerprint": "b24fa2136be0870a39662ebd4ed4c10d5d95cc02f9bb3b2eafa048a24a1df43e",
+      "sourceHash": "795d998cb8896ffc5659e22f7445a962a882c7d9e3a25004c2280abbef9c592c",
       "target": "_en_docs/Smarthome-homeassistant.md",
       "frontMatterSourceHash": "68760f6c99bd201cf6951636aae3604ebe06ff2eb3948f65e4935f1f70355a5b",
       "bodyBlockSourceHashes": [
@@ -508,7 +508,7 @@
         "2b12771ec7f77f31ff8d762a642bda9173520cff44446acc1e89d1fb42550bcb",
         "111fefc8a30175c79d09e57dc4b25f0b4577e0f6646ce84667bea6b41c3dea7a",
         "902e27eb7f43215e4d60d34f66a6d15552e39b4c1ddc0957250e3e669df63f0d",
-        "b7efc9b3ec4ef9d3b5ba20b53596fdbf5640dc278b0ae34563705c8d68eaa303",
+        "603de1d2db7cae3f2af39d460b098892727779e99429603bc76fa504701d4732",
         "70d7b7c3b5279430bfb5c920810dee6ddd1bf3fea036af23378cca82fc48adc7",
         "d982257d6ee616607c2229b245fefe27a5a2de9f90c2ed081c11730e4e97fb8d",
         "b8651bada5141eaa87c410948e45da39b498da2838fb6b1bcd84d4a702e99a17",
@@ -626,10 +626,10 @@
       ]
     },
     "_docs/Softwareversionen.md": {
-      "fingerprint": "77d7b1e373f067d52a07c95ea2a330fb808446976deac66b15f044b26d0f130c",
-      "sourceHash": "4ca7723e1f73b4b89b7bd52676b3d91f58ba87b89f7a6baabf628a8fd4137e33",
+      "fingerprint": "90e62d19f89176db7a14693c79afd2ef83608c8664a1f1716ece23e4eae69362",
+      "sourceHash": "0bc897db9db8e78864d70021bfd9c7359d0b7a0b1d761435bee008d7dc2671ec",
       "target": "_en_docs/Softwareversionen.md",
-      "frontMatterSourceHash": "a0cb43600d33de3361a8b3af4b9ad6fe47e839adeb99b1874db7dbe7f93e8940",
+      "frontMatterSourceHash": "373856a3177113b4880e22f3ce5ec32f80eaadc5b44df30b39f031fec9747a90",
       "bodyBlockSourceHashes": [
         "39ea4ec1f8662eaa6ccc52b08416e48be04951e7decf8a84595158119cdcca74",
         "c6e884ae9f7029c79f8c4279064e95a146b53b275ab660f006db0ea32ec76fad",
@@ -728,10 +728,10 @@
       ]
     },
     "_docs/Varianten.md": {
-      "fingerprint": "fcb7689306c30ff360f72432c18c075a40b9be2ccb8b056baa5e084605bbea0c",
-      "sourceHash": "19b25f0ef28a08e4793612e61cc8800ea3d628cb4fdc8d6788171861f9bdfaab",
+      "fingerprint": "3bd70220fca3bbfdd4d588db904636bd0a851b65063357e579dce97f6be28697",
+      "sourceHash": "d12ff3d6973dd4f91f4945798a2083f56f84fdcb2b392860679a0e60a2d281ae",
       "target": "_en_docs/Varianten.md",
-      "frontMatterSourceHash": "68db3108170dfd7b65dc78f458c0ee1cd059f7fd421bc11f5dba4b08f3a2aeb4",
+      "frontMatterSourceHash": "026c7742dbee2c3191f43aae560ce254e67e0a109166a8edbbccbb2d71da567f",
       "bodyBlockSourceHashes": [
         "a024346e9e150138c0324b6c0d79ddade34b194cd2422c679d5d24b23c90a72e",
         "dfc7a57079f28db2511c5a4f214c7d61c7648bd3b11069823a22c4ad84946140",
@@ -784,10 +784,10 @@
       ]
     },
     "_pages/Home.md": {
-      "fingerprint": "a2b8f8745d54f0dfd14545b20f379c25f140ede54a85b1fb26f55ded78d3894e",
-      "sourceHash": "8987077d6fe728a6808e949b73425f5026577e6e1fdef68982c7a804764f740c",
+      "fingerprint": "da6455c0a2576e5e56409809dd555e48988263f58032e076063db61c0737feff",
+      "sourceHash": "9851af00af958c9f751d503f33f8a5d0996e1f091e9ad09727d5438929f0a564",
       "target": "_en_pages/Home.md",
-      "frontMatterSourceHash": "6a0bf3ee6441ec11168f46802751c3b5236d2828758ae1afbd5d3b9221c85514",
+      "frontMatterSourceHash": "7dd8bfce5b6b7aa6eb11d50e9cecf0eb7556734fc9f87c66d8c1617237e4d43d",
       "bodyBlockSourceHashes": [
         "f04ab0763b9b2bbf32a9d03888d4bf3f75918465ec4235c75dce2919562d947a"
       ]
@@ -1065,6 +1065,28 @@
         "2e077d116432d03c6a1e31c7d876b3dec7d923ea37953ba17e0d68c7021f3906",
         "ff5632ec65fc67a243b2614a49b0efa89658eb56f0c5ae9a75d729cb91db4e2f",
         "921e829eeeb88af3dc0071550f3c3004ff0fdfb2de333537ddb351390d425241"
+      ]
+    },
+    "_pages/DIY-Hardware-Keksausstecher.md": {
+      "fingerprint": "027b28193872e341b2432aa17c232ee768a4e2f0856fd1fc56c33f2c4e241e58",
+      "sourceHash": "4a9586b383bbd84068da55b90da457e6b503e807211a443de99214521c64d98a",
+      "target": "_en_pages/DIY-Hardware-Keksausstecher.md",
+      "frontMatterSourceHash": "4bb6920b57bb0ab4f05832d7fdeaf015e8b0e7983a128538d2f0f39c56906600",
+      "bodyBlockSourceHashes": [
+        "03063db4013b661520f8ac6be31ec8ffb40ea8be9dd777ec939c382de7ce7de6",
+        "147a772fda344206086dd01d32edbef99b7e5b45cc9f8ffa8d379c786f9a6957",
+        "118fdbbd997821b143d72271459e0f6f08698ee689dc7c08131655dd74a1005e",
+        "ec20117a85c3b476f42e6a749f3863e417072b857a33c2291b9abb49274a094b",
+        "be041342b3e66539bbcee1bd846f6b6225099cfb241914240a613c397c744bcc",
+        "f09e340c3959ec75f16b38715eb450d780c275da4cc15ff90b28e782b9fd6303",
+        "b76974618a2946a0929dd4973a127b669e922f6c82a89848d78bd6d02e2af0bf",
+        "67bc7bd13d9a3de263ecce4c86ed565a1b06b9e5ff61297383bc89d4c98fe693",
+        "67e83ecd289f3952a97117efa1aa3399478f6bc0e94c7507833835730c913448",
+        "8679af38dc6671eb89a50fa25059b03c03a18c1e39e5d163c5257f6f0381cff1",
+        "caaca797a07d82de79e86ee42ce382c89af5536ecdcf2d7acc908eb4d01949d7",
+        "0081f6953eaa009897a04b607a298867706f91cc7ab94b91359e4904fe409699",
+        "0d0057661980c9ea132e3bcf158254c27a399b1201c1d6e065b5e5963e4638d6",
+        "b5260fb101e5d3d18de83ab82bbb80589ecde2741ff901d1df1ab2a508c50389"
       ]
     }
   },

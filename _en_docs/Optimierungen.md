@@ -1,7 +1,7 @@
 ---
-title: "Optimizations: Efficiency, Consumption and Heating Curve"
+title: "Optimizations: Efficiency, Consumption, and Heating Curve"
 headline: "Optimizations"
-excerpt: "Tips for optimizing Bosch CS5800/6800i and Buderus WLW176/186i for better efficiency, lower consumption and suitable heating curves."
+excerpt: "Optimize Bosch CS5800/6800i and Buderus WLW176/186i: heating curve, domestic hot water, circulation pump, temperature difference, and flow rates."
 permalink: /en/docs/optimizations/
 toc: true
 sidebar:
