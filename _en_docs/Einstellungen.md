@@ -1,7 +1,7 @@
 ---
-title: "Settings: Heating Curve, Domestic Hot Water, Auxiliary Heater, ..."
-headline: "Settings: Heating Curve, Domestic Hot Water, Auxiliary Heater, ..."
-excerpt: "Settings overview for Bosch CS5800/6800i and Buderus WLW176/186i with heating curve, room temperature, domestic hot water, circulation pump, and important menu items."
+title: "Adjusting the heat pump: heating curve and domestic hot water"
+headline: "Heating curve, domestic hot water and further settings"
+excerpt: "Adjusting the heating curve and domestic hot water for Bosch CS5800/6800i and Buderus WLW176/186i: menu paths for room temperature, circulation pump and auxiliary heater."
 permalink: /en/docs/settings/
 toc: true
 sidebar:

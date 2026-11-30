@@ -1,7 +1,7 @@
 ---
-title: "Variants, Output and COP"
+title: "Bosch and Buderus heat pumps in model comparison"
 headline: "Variants"
-excerpt: "Bosch and Buderus heat pumps compared: identical models CS5800i/WLW176i, CS6800i/WLW186i, CS8800i/WLW186i MBE+ and others."
+excerpt: "Which Bosch and Buderus heat pumps are identical in construction? An overview of model families, differences, heating output, and COP."
 permalink: /en/docs/variants/
 toc: true
 sidebar:

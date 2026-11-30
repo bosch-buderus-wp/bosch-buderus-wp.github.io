@@ -12,7 +12,7 @@ feature_row:
   - alt: "docs"
     image_path: /assets/images/home-dokumentation.jpg
     title: "Documentation"
-    excerpt: "Documentation for the heat pumps"
+    excerpt: "Documentation on the heat pumps"
     url: "/en/docs/intro/"
     btn_class: "btn--primary"
     btn_label: "Read heat pump documentation"
@@ -23,27 +23,34 @@ feature_row:
     url: "/en/simulator/"
     btn_class: "btn--primary"
     btn_label: "Open heat pump simulator"
-  - alt: "Metriken"
+  - alt: "Metrics"
     image_path: /assets/images/home-metriken.jpg
     title: "Metrics"
     excerpt: "Data collection and visualization"
     url: "/en/metrics/"
     btn_class: "btn--primary"
     btn_label: "View heat pump metrics"
-  - alt: "Erfahrungen"
+  - alt: "Experiences"
     image_path: /assets/images/home-erfahrungen.jpg
     title: "Experiences"
-    excerpt: "User reports"
+    excerpt: "Experience reports"
     url: "/en/xps/matthias/"
     btn_class: "btn--primary"
-    btn_label: "Read user report"
+    btn_label: "Read experience report"
   - alt: "Links"
     image_path: /assets/images/home-links.jpg
     title: "Links"
-    excerpt: "Books, installation instructions & forums"
+    excerpt: "Books, installation manuals & forums"
     url: "/en/links/"
     btn_class: "btn--primary"
     btn_label: "View links and resources"
+  - alt: "Illustration with heat pump, cookie cutter and screwdriver"
+    image_path: /assets/images/home-diy-hardware.jpg
+    title: "DIY & Hardware"
+    excerpt: "Projects for recreating around the heat pump"
+    url: "/en/diy-hardware/cookie-cutter/"
+    btn_class: "btn--primary"
+    btn_label: "View DIY projects"
 lang: en
 translation_url: /
 translation_generated: true

@@ -1,7 +1,7 @@
 ---
-title: "Software versions, firmware and releases"
+title: "Bosch/Buderus heat pumps: Firmware and updates"
 headline: "Software versions"
-excerpt: "Overview of software versions and firmware releases for Bosch CS5800/6800i and Buderus WLW176/186i heat pumps."
+excerpt: "Software versions and updates for Bosch CS5800/6800i and Buderus WLW176/186i: What has changed, where to find the software version, and who installs the update."
 permalink: /en/docs/software-versions/
 toc: true
 sidebar:
