@@ -1,7 +1,7 @@
 ---
-title: "Bosch HomeCom Easy & MyBuderus App: Functions, Limitations and Problems"
-headline: "HomeCom Easy & MyBuderus App"
-excerpt: "Overview of functions, limitations and typical problems of the HomeCom Easy and MyBuderus apps for Bosch CS5800/6800i and Buderus WLW176/186i."
+title: "Apps for Bosch and Buderus heat pumps"
+headline: "Apps for the heat pump"
+excerpt: "Apps for Bosch and Buderus heat pumps: HomeCom Easy and MyBuderus for operation, Nathan Labs for live data, efficiency analysis, and energy-saving tips."
 permalink: /en/docs/app/
 toc: true
 sidebar:
@@ -11,84 +11,52 @@ translation_url: /docs/app/
 translation_generated: true
 ---
 
+Which app is right depends on what you want to do. HomeCom Easy and MyBuderus are primarily used to operate the heat pump. Nathan Labs analyses operating data and provides recommendations for optimisation.
+
+| App                                                                   | What it is suitable for                                                             |
+| --------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| [Bosch HomeCom Easy and MyBuderus](#bosch-homecom-easy-und-mybuderus) | Operate heating and domestic hot water, change time programs, and export energy data |
+| [Nathan Labs](#nathan-labs)                                           | Analyze consumption, performance factor, and cycling behavior, and identify savings potential |
+
+## Bosch HomeCom Easy and MyBuderus
+
 Anyone who has purchased the Bosch Connect-Key or the Buderus wireless module for their heat pump can use the **Bosch HomeCom Easy** or **Buderus MyBuderus** app to:
 
 - monitor values,
 - make settings, and
 - view energy consumption.
 
-|         | Bosch                                                                                   | Buderus                                                                                |
-| :------ | :-------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- |
-| Android | [HomeCom Easy](https://play.google.com/store/apps/details?id=com.bosch.tt.dashtt&hl=de) | [MyBuderus](https://play.google.com/store/apps/details?id=com.buderus.tt.dashtt&hl=de) |
-| iOS     | [HomeCom Easy](https://apps.apple.com/de/app/homecom-easy/id1438634070)                 | [MyBuderus](https://apps.apple.com/de/app/mybuderus/id1509444082)                      |
+| App | App Store | Google Play |
+| --- | --- | --- |
+| Bosch HomeCom Easy | <a href="https://apps.apple.com/de/app/homecom-easy/id1438634070"><img class="store-badge store-badge--apple" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/de-de" alt="Download HomeCom Easy from the App Store"></a> | <a href="https://play.google.com/store/apps/details?id=com.bosch.tt.dashtt&amp;hl=de"><img class="store-badge store-badge--google" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="Download HomeCom Easy from Google Play"></a> |
+| MyBuderus | <a href="https://apps.apple.com/de/app/mybuderus/id1509444082"><img class="store-badge store-badge--apple" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/de-de" alt="Download MyBuderus from the App Store"></a> | <a href="https://play.google.com/store/apps/details?id=com.buderus.tt.dashtt&amp;hl=de"><img class="store-badge store-badge--google" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="Download MyBuderus from Google Play"></a> |
 
-## Home screen
+In the **System overview**, you can display your favorite measured values.
+Under **Heating circuit**, you can set the operating mode, target temperature, and time programs.
+Under **Domestic hot water**, you will find the operating modes, time programs, and the function for extra domestic hot water.
+Using the `Energy monitoring` tile at the very bottom, you can view consumption, generated heat, and efficiency.
+Under **Statistics → Data management → Download data**, you can export the energy data as a CSV file.
+For implausible consumption values, the information under [Energy monitoring and electricity consumption](/en/docs/technical-design/#energiemonitoring-und-stromverbrauch) may help you classify them.
 
-The following functions can be accessed from the home screen:
+<a href="https://i.ibb.co/ksqt5Jf6/App-Home.png"><img class="app-screenshot" src="https://i.ibb.co/ksqt5Jf6/App-Home.png" alt="HomeCom Easy home screen" width="30%"></a>
+<a href="https://i.ibb.co/ycQFHsQv/App-WW-Programm.png"><img class="app-screenshot" src="https://i.ibb.co/ycQFHsQv/App-WW-Programm.png" alt="HomeCom app: domestic hot water time program" title="HomeCom app: domestic hot water time program" width="30%"></a>
+<a href="https://i.ibb.co/B2G1y7k0/App-Anlagen-Monitoring.png"><img class="app-screenshot" src="https://i.ibb.co/B2G1y7k0/App-Anlagen-Monitoring.png" alt="HomeCom app: system monitoring" title="HomeCom app: system monitoring" width="30%"></a>
 
-- Menu (3 lines at the top left):
-  - Devices
-  - Notifications
-  - Personalize
-  - Settings
-- Energy monitoring (icon at the top right)
-- Actions: change presence status
-- Heating circuit:
-  - Operating mode:
-    - Off: Heating is off
-    - Manual: Heating is operated continuously
-    - Auto: The target room temperature is selected automatically based on the time of day and the time program settings, e.g. to implement a night setback
-  - Manual target room temperature setting
-  - Boost
-  - Time programs for operating mode=Auto
-- Domestic hot water
-  - Operating mode:
-    - Off
-    - Eco+
-    - Eco
-    - Comfort
-    - Auto: The domestic hot water production mode is selected automatically based on the time of day and the time program settings
-  - Extra domestic hot water
-  - Time programs for operating mode=Auto
-- Energy monitoring
+## Nathan Labs
 
-<a href="/assets/images/App-Home.jpg"><img src="/assets/images/App-Home.jpg" alt="HomeCom app: Home page" title="HomeCom app: Home page" width="24%"></a>
-<a href="/assets/images/App-Warmwasser.jpg"><img src="/assets/images/App-Warmwasser.jpg" alt="HomeCom app: Domestic hot water mode selection" title="HomeCom app: Domestic hot water mode selection" width="24%"></a>
-<a href="/assets/images/App-EnergieMonitoring.jpg"><img src="/assets/images/App-EnergieMonitoring.jpg" alt="HomeCom app: Energy monitoring" title="HomeCom app: Energy monitoring" width="24%"></a>
-<a href="/assets/images/App-Überwachung.jpg"><img src="/assets/images/App-Überwachung.jpg" alt="HomeCom app: Monitoring values" title="HomeCom app: Monitoring values" width="24%"></a>
+How efficiently is your heat pump running, and where can you save electricity?
+With the Nathan-Labs app, you can see what your system is currently doing, how its efficiency is developing, and which settings are worth taking a closer look at.
 
-## Energy monitoring
+- **See what the system is doing live.** Current power consumption, heat output, modulation, icing, and flow, return, and domestic hot water temperatures make operation transparent.
+- **Understand consumption and efficiency over time.** Electricity consumption, heat generated, performance factor, compressor starts, and operating times show how operation changes over time.
+- **Find specific ways to save electricity.** Depending on the tariff, Nathan compares your system with reference systems and provides recommendations, for example regarding the heating curve, domestic hot water losses, or frequent compressor starts.
 
-In energy monitoring, you can select between the following 3 areas at the bottom:
+<a href="https://play.google.com/store/apps/details?id=com.nathanlabs.app"><img class="store-badge store-badge--google" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="Download Nathan Labs from Google Play"></a>
 
-- Generated and consumed energy:
-  - Pie charts (see image above):
-    - Generated energy: Heat pump (= electrical energy used) vs. Environment (= ambient heat)
-    - Consumed energy: Additional heater (= electric backup heater) vs. Heat pump (= electrical energy used for heat pump)
-  - Periods: Today, This month, Total
-  - Detailed view
-- Efficiency:
-  - Bar chart: Consumed energy vs. generated energy per calendar year
-  - Share of additional heater in %
-- Statistics:
-  - Total consumption:
-    - Additional heater: Total energy consumption of the electric backup heater in kWh
-    - Heat pump: Total energy consumption of the heat pump (without electric backup heater) in kWh
-  - Total generation:
-    - Heat pump: Total energy consumption of the heat pump + electric backup heater in kWh
-    - Environment: Additional heat energy obtained from the environment in kWh
-  - Overall efficiency:
-    - Consumed energy: Total energy consumption of the heat pump + electric backup heater in kWh
-    - Generated energy: Total heat energy generated in kWh
-  - Total starts:
-    - Heating: Compressor starts for heating operation
-    - Domestic hot water: Compressor starts for domestic hot water operation
-  - Data management:
-    - Download data: Data is downloaded as a CSV file
+For an initial check, you can also have your CSV file from HomeCom Easy or MyBuderus analyzed free of charge and without an account on the [Nathan Labs website](https://nathan-labs.com/).
 
-## Criticism
-
-- Values do not always appear to be correct
-- The app has long loading times (5–10s)
-- Alarms for malfunctions do not work as expected
-- Somewhat complicated menu navigation, e.g. to access the current flow temperature
+<figure class="third">
+  <a href="https://i.ibb.co/PZskg6cB/Nathan-Labs-App-Live.png"><img class="app-screenshot" src="https://i.ibb.co/PZskg6cB/Nathan-Labs-App-Live.png" alt="Nathan Labs App: Live operating data of the heat pump"></a>
+  <a href="https://i.ibb.co/ZpFx2bpk/Nathan-Labs-App-Verlauf.png"><img class="app-screenshot" src="https://i.ibb.co/ZpFx2bpk/Nathan-Labs-App-Verlauf.png" alt="Nathan Labs App: Consumption view"></a>
+  <a href="https://i.ibb.co/6JbmX22C/Nathan-Labs-App-Analyse.png"><img class="app-screenshot" src="https://i.ibb.co/6JbmX22C/Nathan-Labs-App-Analyse.png" alt="Nathan Labs App: Analysis view"></a>
+</figure>
