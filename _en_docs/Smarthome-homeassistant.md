@@ -243,4 +243,9 @@ To use the configuration, simply create a new dashboard in the dashboard overvie
 Then click the pencil icon in the upper right, followed by the three dots, and then select _Raw configuration editor_.
 You can paste the configuration there, save it, and use the dashboard directly.
 
-More details will follow shortly.
+The following community projects are also available for display and control:
+
+- [Heatpump Hydraulic Card](https://github.com/Sturmi77/heatpump-hydraulic-card) displays an animated hydraulic schematic in the dashboard and offers a preset for Bosch/Buderus with EMS-ESP.
+- [EMS-ESP-Manager](https://github.com/Sascha883/EMS-ESP-Manager) adds a control panel to Home Assistant with an overview of heating, domestic hot water, and energy, as well as configuration options via EMS-ESP.
+
+Installation and requirements can be found in the respective project descriptions.
