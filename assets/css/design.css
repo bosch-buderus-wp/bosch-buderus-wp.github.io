@@ -135,6 +135,17 @@ body.layout--splash .page__hero--overlay .page__lead {
 .page__content > h3 { margin-top: 1.8em; font-size: 1.2em; letter-spacing: -.02em; }
 .page__content > p:first-of-type { font-size: 1.04em; }
 .page__content img:not(.emoji) { border-radius: 10px; }
+.page__content img.store-badge {
+  width: auto;
+  height: 40px;
+  border-radius: 0;
+  vertical-align: middle;
+}
+/* The Google PNG has 192 visible rows out of 250. */
+.page__content img.store-badge--google { height: 52px; }
+.page__content img.app-screenshot {
+  box-shadow: 0 0 0 1px rgba(37, 49, 58, .12), 0 4px 12px rgba(37, 49, 58, .16);
+}
 .page__content > :is(ul, ol) li + li { margin-top: .4em; }
 .page__content blockquote { border-left: 3px solid var(--accent); background: var(--surface); padding: 18px 22px; font-style: normal; }
 .page__content > table { width: fit-content; max-width: 100%; font-size: .84em; border: 1px solid var(--line); border-radius: 8px; }

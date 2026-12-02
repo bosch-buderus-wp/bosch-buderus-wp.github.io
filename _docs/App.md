@@ -1,10 +1,19 @@
 ---
-title: "Bosch HomeCom Easy & MyBuderus App: Funktionen, Grenzen und Probleme"
-headline: "HomeCom Easy & MyBuderus App"
-excerpt: "Überblick über Funktionen, Grenzen und typische Probleme der HomeCom Easy und MyBuderus App für Bosch CS5800/6800i und Buderus WLW176/186i."
+title: "Apps für Bosch- und Buderus-Wärmepumpen"
+headline: "Apps für die Wärmepumpe"
+excerpt: "Apps für Bosch- und Buderus-Wärmepumpen: HomeCom Easy und MyBuderus zur Bedienung, Nathan Labs für Live-Daten, Effizienzanalyse und Spartipps."
 permalink: /docs/app/
 toc: true
 ---
+
+Welche App passt, hängt davon ab, was ihr tun möchtet. HomeCom Easy und MyBuderus dienen vor allem zur Bedienung der Wärmepumpe. Nathan Labs wertet Betriebsdaten aus und gibt Hinweise zur Optimierung.
+
+| App                                                                   | Wofür sie sich eignet                                                              |
+| --------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| [Bosch HomeCom Easy und MyBuderus](#bosch-homecom-easy-und-mybuderus) | Heizung und Warmwasser bedienen, Zeitprogramme ändern und Energiedaten exportieren |
+| [Nathan Labs](#nathan-labs)                                           | Verbrauch, Arbeitszahl und Taktverhalten auswerten und Einsparpotenziale finden    |
+
+## Bosch HomeCom Easy und MyBuderus
 
 Wer den Bosch Connect-Key oder das Buderus Funkmodul zu seiner Wärmepumpe erworben hat, kann mit der **Bosch HomeCom Easy** oder **Buderus MyBuderus** App:
 
@@ -12,78 +21,37 @@ Wer den Bosch Connect-Key oder das Buderus Funkmodul zu seiner Wärmepumpe erwor
 - Einstellungen vornehmen und
 - Energieverbräuche einsehen.
 
-|         | Bosch                                                                                   | Buderus                                                                                |
-| :------ | :-------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------- |
-| Android | [HomeCom Easy](https://play.google.com/store/apps/details?id=com.bosch.tt.dashtt&hl=de) | [MyBuderus](https://play.google.com/store/apps/details?id=com.buderus.tt.dashtt&hl=de) |
-| iOS     | [HomeCom Easy](https://apps.apple.com/de/app/homecom-easy/id1438634070)                 | [MyBuderus](https://apps.apple.com/de/app/mybuderus/id1509444082)                      |
+| App | App Store | Google Play |
+| --- | --- | --- |
+| Bosch HomeCom Easy | <a href="https://apps.apple.com/de/app/homecom-easy/id1438634070"><img class="store-badge store-badge--apple" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/de-de" alt="HomeCom Easy im App Store laden"></a> | <a href="https://play.google.com/store/apps/details?id=com.bosch.tt.dashtt&amp;hl=de"><img class="store-badge store-badge--google" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="HomeCom Easy bei Google Play herunterladen"></a> |
+| MyBuderus | <a href="https://apps.apple.com/de/app/mybuderus/id1509444082"><img class="store-badge store-badge--apple" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/de-de" alt="MyBuderus im App Store laden"></a> | <a href="https://play.google.com/store/apps/details?id=com.buderus.tt.dashtt&amp;hl=de"><img class="store-badge store-badge--google" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="MyBuderus bei Google Play herunterladen"></a> |
 
-## Startbildschirm
+In der **Systemübersicht** kann man seine favorisierten Messwerte einblenden lassen.
+Unter **Heizkreis** könnt ihr Betriebsart, Wunschtemperatur und Zeitprogramme einstellen.
+Unter **Warmwasser** findet ihr die Betriebsmodi, die Zeitprogramme und die Funktion für Extra-Warmwasser.
+Über die Kachel `Energiemonitoring`ganz unten könnt ihr Verbrauch, erzeugter Wärme und Effizienz einsehen.
+Unter **Statistiken → Datenverwaltung → Daten herunterladen** könnt ihr die Energiedaten als CSV-Datei exportieren.
+Bei unplausiblen Verbrauchswerten hilft euch ggf. die Einordnung unter [Energiemonitoring und Stromverbrauch](/docs/technischer-aufbau/#energiemonitoring-und-stromverbrauch).
 
-Vom Startbildschirm gelangt man zu folgenden Funktionen:
+<a href="https://i.ibb.co/ksqt5Jf6/App-Home.png"><img class="app-screenshot" src="https://i.ibb.co/ksqt5Jf6/App-Home.png" alt="Startbildschirm von HomeCom Easy" width="30%"></a>
+<a href="https://i.ibb.co/ycQFHsQv/App-WW-Programm.png"><img class="app-screenshot" src="https://i.ibb.co/ycQFHsQv/App-WW-Programm.png" alt="HomeCom App: Warmwasser Zeitprogramm" title="HomeCom App: Warmwasser Zeitprogramm" width="30%"></a>
+<a href="https://i.ibb.co/B2G1y7k0/App-Anlagen-Monitoring.png"><img class="app-screenshot" src="https://i.ibb.co/B2G1y7k0/App-Anlagen-Monitoring.png" alt="HomeCom App: Anlagen Monitoring" title="HomeCom App: Anlagen Monitoring" width="30%"></a>
 
-- Menü (3 Striche oben links):
-  - Geräte
-  - Benachrichtigungen
-  - Personalisieren
-  - Einstellungen
-- Energiemonitoring (Symbol oben rechts)
-- Aktionen: Anwesenheitsstatus ändern
-- Heizkreis:
-  - Betriebsart:
-    - Aus: Heizung ist aus
-    - Manuell: Es wird konstant durchgeheizt
-    - Auto: Die Raumsolltemperatur wird anhand der Tageszeit und den Zeitprogrammeinstellungen automatisch gewählt, z.B. um eine Nachtabsenkung zu realisieren
-  - Manuelle Raumsolltemperatureinstellung
-  - Boost
-  - Zeitprogramme für Betriebsart=Auto
-- Warmwasser
-  - Betriebsart:
-    - Aus
-    - Eco+
-    - Eco
-    - Komfort
-    - Auto: Der Warmwasserbereitungsmodus wird anhand der Tageszeit und den Zeitprogrammeinstellungen automatisch gewählt
-  - Extra-Warmwasser
-  - Zeitprogramme für Betriebsart=Auto
-- Energiemonitoring
+## Nathan Labs
 
-<a href="/assets/images/App-Home.jpg"><img src="/assets/images/App-Home.jpg" alt="HomeCom App: Startseite" title="HomeCom App: Startseite" width="24%"></a>
-<a href="/assets/images/App-Warmwasser.jpg"><img src="/assets/images/App-Warmwasser.jpg" alt="HomeCom App: Warmwasser Modusauswahl" title="HomeCom App: Warmwasser Modusauswahl" width="24%"></a>
-<a href="/assets/images/App-EnergieMonitoring.jpg"><img src="/assets/images/App-EnergieMonitoring.jpg" alt="HomeCom App: Energie Monitoring" title="HomeCom App: Energie Monitoring" width="24%"></a>
-<a href="/assets/images/App-Überwachung.jpg"><img src="/assets/images/App-Überwachung.jpg" alt="HomeCom App: Überwachung von Werten" title="HomeCom App: Überwachung von Werten" width="24%"></a>
+Wie effizient läuft eure Wärmepumpe, und wo könnt ihr Strom sparen?
+Mit der App Nathan-Labs seht ihr, was eure Anlage gerade macht, wie sich ihre Effizienz entwickelt und welche Einstellungen sich genauer anzuschauen lohnen.
 
-## Energiemonitoring
+- **Live sehen, was die Anlage macht.** Aktuelle Stromaufnahme, Wärmeleistung, Modulation, Vereisung sowie Vorlauf-, Rücklauf- und Warmwassertemperatur machen den Betrieb nachvollziehbar.
+- **Verbrauch und Effizienz im Verlauf verstehen.** Stromverbrauch, erzeugte Wärme, Arbeitszahl, Verdichterstarts und Laufzeiten zeigen, wie sich der Betrieb über die Zeit verändert.
+- **Konkrete Ansatzpunkte zum Stromsparen finden.** Je nach Tarif vergleicht Nathan eure Anlage mit Referenzanlagen und gibt Empfehlungen, etwa zur Heizkurve, zu Warmwasserverlusten oder zu häufigen Verdichterstarts.
 
-Im Energiemonitoring kann man unten zwischen den folgenden 3 Bereichen wählen:
+<a href="https://play.google.com/store/apps/details?id=com.nathanlabs.app"><img class="store-badge store-badge--google" src="https://play.google.com/intl/en_us/badges/static/images/badges/de_badge_web_generic.png" alt="Nathan Labs bei Google Play herunterladen"></a>
 
-- Erzeugte und verbrauchte Energie:
-  - Kreisdiagramme (siehe Bild oben):
-    - Erzeugte Energie: Wärmepumpe (=eingesetzte elektrische Energie) vs. Umgebung (=Umweltwärme)
-    - Verbrauchte Energie: Zusatzheizer (=elektrischer Zuheizer) vs. Wärmepumpe (=eingesetzte elektrische Energie für Wärmepumpe)
-  - Zeiträume: Heute, Diesen Monat, Gesamt
-  - Detailansicht
-- Effizienz:
-  - Säulendiagramm: Verbrauchte Energie vs. Erzeugte Energie pro Kalenderjahr
-  - Anteil Zusatzheizer in %
-- Statistiken:
-  - Gesamtverbrauch:
-    - Zusatzheizer: Gesamtenergieverbrauch des elektrischen Zuheizers in kWh
-    - Wärmepumpe: Gesamtenergieverbrauch der Wärmepumpe (ohne Zuheizer) in kWh
-  - Gesamterzeugung:
-    - Wärmepumpe: Gesamtenergieverbrauch der Wärmepumpe + Zuheizer in kWh
-    - Umgebung: Zusätzlich gewonnene Wärmeenergie aus der Umgebung in kWh
-  - Gesamteffizienz:
-    - Verbrauchte Energie: Gesamtenergieverbrauch der Wärmepumpe + Zuheizer in kWh
-    - Erzeugte Energie: Gesamte gewonnene Wärmeenergie in kWh
-  - Gesamtstarts:
-    - Heizung: Kompressorstarts für Heizbetrieb
-    - Warmwasser: Kompressorstarts für Warmwasserbetrieb
-  - Datenverwaltung:
-    - Daten herunterladen: Daten werden als CSV-Datei heruntergeladen
+Für einen ersten Check könnt ihr auch eure CSV-Datei aus HomeCom Easy oder MyBuderus auf der [Nathan-Labs-Website](https://nathan-labs.com/) kostenlos und ohne Konto auswerten lassen.
 
-## Kritik
-
-- Werte scheinen nicht immer korrekt zu sein
-- App hat lange Ladezeiten (5-10s)
-- Alarme bei Fehlfunktionen funktionieren nicht wie erwartet
-- Etwas komplizierte Menüführung, z.B. um zur aktuellen Vorlauftemperatur zu gelangen
+<figure class="third">
+  <a href="https://i.ibb.co/PZskg6cB/Nathan-Labs-App-Live.png"><img class="app-screenshot" src="https://i.ibb.co/PZskg6cB/Nathan-Labs-App-Live.png" alt="Nathan Labs App: Live-Betriebsdaten der Wärmepumpe"></a>
+  <a href="https://i.ibb.co/ZpFx2bpk/Nathan-Labs-App-Verlauf.png"><img class="app-screenshot" src="https://i.ibb.co/ZpFx2bpk/Nathan-Labs-App-Verlauf.png" alt="Nathan Labs App: Verbrauchsansicht"></a>
+  <a href="https://i.ibb.co/6JbmX22C/Nathan-Labs-App-Analyse.png"><img class="app-screenshot" src="https://i.ibb.co/6JbmX22C/Nathan-Labs-App-Analyse.png" alt="Nathan Labs App: Analyseansicht"></a>
+</figure>
