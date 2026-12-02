@@ -238,4 +238,9 @@ Um die Konfiguration zu übernehmen, erstellt euch einfach ein neues Dashboard i
 und klickt dann oben rechts auf den Stift, dann auf die 3 Punkte und dann auf _Raw-Konfigurationseditor_.
 Dort könnt ihr dann die Konfiguration reinkopieren, speichern und das Dashboard direkt nutzen.
 
-Weitere Details folgen in Kürze.
+Für die Darstellung und Bedienung gibt es auch diese Community-Projekte:
+
+- [Heatpump Hydraulic Card](https://github.com/Sturmi77/heatpump-hydraulic-card) zeigt ein animiertes Hydraulikschema im Dashboard und bietet eine Voreinstellung für Bosch/Buderus mit EMS-ESP.
+- [EMS-ESP-Manager](https://github.com/Sascha883/EMS-ESP-Manager) ergänzt Home Assistant um ein Bedienpanel mit Heizungs-, Warmwasser- und Energieübersicht sowie Einstellmöglichkeiten über EMS-ESP.
+
+Installation und Voraussetzungen findet ihr in den jeweiligen Projektbeschreibungen.
