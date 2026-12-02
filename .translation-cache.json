@@ -498,8 +498,8 @@
       ]
     },
     "_docs/Smarthome-homeassistant.md": {
-      "fingerprint": "b24fa2136be0870a39662ebd4ed4c10d5d95cc02f9bb3b2eafa048a24a1df43e",
-      "sourceHash": "795d998cb8896ffc5659e22f7445a962a882c7d9e3a25004c2280abbef9c592c",
+      "fingerprint": "1925c83e3d3ea2a3683dc2ed6b1ceaf66e1f0b368c649f2c52cba4717ff4b3ea",
+      "sourceHash": "72b303cf58ab347a63be45112f21328b6b11c5ae16d328c44f228ad9216f6812",
       "target": "_en_docs/Smarthome-homeassistant.md",
       "frontMatterSourceHash": "68760f6c99bd201cf6951636aae3604ebe06ff2eb3948f65e4935f1f70355a5b",
       "bodyBlockSourceHashes": [
@@ -557,7 +557,9 @@
         "edd8c74c2e846ead17c7b5831f612ba80ee6198ffb766476969121c0152c7647",
         "1f574d54ddb9f58f93e378b73c0adc7909ab60b7090d6e504c0aaac47b435270",
         "7d69f2a8f495a0cc5ce6fa52d88e60aa8ca8d9a2e12811bd49afcc4c4087d355",
-        "178dcb2c702cdd1cd7dfce1871c107a87d0e9eb7c4db098878c56733c541f497"
+        "d587848fce2f245633c52a850549613b797c8626fc803507817c3c023464cdee",
+        "2309c0601b32e8a4cf3ae396c41a9e0a61f113e8f6c5193e5b0ddb7fead2ee4f",
+        "a03d2ed13b4061d29864fb0edefd6c4f15bdc3594509087b5e6b536ad85628e5"
       ]
     },
     "_docs/Smarthome-openhab.md": {
