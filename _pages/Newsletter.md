@@ -23,5 +23,6 @@ abmelden.
 
 ## Bisherige Ausgaben
 
-- [Ausgabe 02 · Oktober 2026: Arbeitszahlen, Heizlast und Smart Home]({{ '/newsletter/2026-10/' | relative_url }})
-- [Ausgabe 01 · September 2026: Septemberrückblick, neue Modellvarianten und lokale REST API]({{ '/newsletter/2026-09/' | relative_url }})
+- [Ausgabe 03 · Dezember 2026: November-Rückblick, Heizlast und Wärmepumpen-Plätzchen]({{ '/newsletter/2026-12/' | relative_url }})
+- [Ausgabe 02 · November 2026: Arbeitszahlen, Heizlast und Smart Home]({{ '/newsletter/2026-10/' | relative_url }})
+- [Ausgabe 01 · Oktober 2026: Septemberrückblick, neue Modellvarianten und lokale REST API]({{ '/newsletter/2026-09/' | relative_url }})
