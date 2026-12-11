@@ -13,7 +13,9 @@ The entry point `heatpump-simulator.js` orchestrates these modules. It does not 
 ## System being simulated (context)
 
 - Monoblock air/water heat pump (Bosch CS5800/6800i, Buderus WLW176/186i). The refrigeration circuit remains inside the outdoor unit.
-- Primary circuit (PC0 pump) carries heat to the indoor buffer and is controlled by a fixed spread (e.g., 3.5 K).
+- The primary circuit (PC0 pump) carries heat to the indoor buffer and targets a spread (e.g., 3.5 K).
+- The simulator assumes a minimum primary flow of 500 l/h during heating.
+- At low loads, this minimum flow reduces the actual spread below the target.
 - Heating circuit (PC1 pump) is hydraulically decoupled via the buffer and is controlled by constant differential pressure (e.g., 150 mbar).
 - If primary mass flow (m_p) differs from heating mass flow (m_h), the buffer mixes flow/return accordingly (acts as a hydraulic softener).
 
@@ -57,7 +59,7 @@ The entry point `heatpump-simulator.js` orchestrates these modules. It does not 
 - Flow Temperature at 20°C (°C)
 - Flow Temperature at Standard Outdoor Temperature (°C)
 - Building Heating Load at Standard Outdoor Temperature (kW)
-- Spread of Primary Circuit TC3–TC0 (K)
+- Target spread of Primary Circuit TC3–TC0 (K)
 - Differential Pressure of PC1 (mbar)
 - Flow volume of PC1 at 150 mbar (l/h)
 

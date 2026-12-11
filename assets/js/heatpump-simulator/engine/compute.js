@@ -23,6 +23,7 @@
    * Physical constants and simulation approaches.
    */
   const CONST = {
+    PRIMARY_MIN_FLOW_LPH: 500,
     cp_J_per_kgK: 4180, // J/(kg*K)
     TE_APPROACH_K: 7, // Evaporator temperature approach
     TC_APPROACH_K: 4, // Condenser temperature approach
@@ -409,10 +410,12 @@
         params.stdOutdoorTempC,
       );
 
-    // 3. Primary-side flow from available heat and chosen spread
-    const deltaT_primaryK = Math.max(0.5, params.primarySpreadK);
+    // 3. Maintain the minimum primary flow while heating.
+    const targetSpreadK = Math.max(0.5, params.primarySpreadK);
     const mPrimary_kgps =
-      buildingLoadW > 0 ? buildingLoadW / (cp * deltaT_primaryK) : 0;
+      buildingLoadW > 0
+        ? Math.max(buildingLoadW / (cp * targetSpreadK), CONST.PRIMARY_MIN_FLOW_LPH / 3600)
+        : 0;
 
     // 4. Equivalent required secondary-side deltaT to satisfy building load
     const hydraulics = resolveHydronicTemperatures(
@@ -420,7 +423,6 @@
       targetFlowC,
       mPrimary_kgps,
       mHeating_kgps,
-      deltaT_primaryK,
     );
 
     // 5. Estimate COP

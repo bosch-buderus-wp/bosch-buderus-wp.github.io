@@ -79,7 +79,7 @@
       },
       {
         key: "primarySpreadK",
-        label: "Spreizung des Primärkreises TC3-TC0",
+        label: "Sollspreizung des Primärkreises TC3-TC0",
         type: "range",
         min: 3,
         max: 8,

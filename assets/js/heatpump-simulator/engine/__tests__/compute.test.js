@@ -58,15 +58,8 @@ describe("Heat Pump Engine Specification Validation", () => {
             const spreadK = 5.0; // Typical spread
             const cp = 4180;
 
-            // To ensure no temperature is lost in the buffer (primaryFlowTempC = heatingFlowTempC),
-            // we must ensure that primary mass flow matches heating mass flow.
-            //
-            // 1. mPrimary = loadW / (cp * deltaT_primaryK)
-            // 2. mHeating = (heatingFlowLph / 3600) * sqrt(pressure / 150)
-            //
-            // Setting pressure = 150 and deltaT_primaryK = spreadK:
-            // heatingFlowLph = (loadW / (cp * spreadK)) * 3600
-            const targetFlowLph = (loadW / (cp * spreadK)) * 3600;
+            // Match PC0 at 150 mbar so both loops have the W35 test temperature.
+            const targetFlowLph = Math.max(500, (loadW / (cp * spreadK)) * 3600);
 
             const params = {
               ...DEFAULTS,
@@ -104,5 +97,26 @@ describe("Heat Pump Engine Specification Validation", () => {
         });
       });
     });
+  });
+});
+
+describe("Minimum primary flow", () => {
+  it.each([
+    [0, 0, 0],
+    [1, 500, 1.7225],
+    [3, 861.2440, 3],
+    [7, 2009.5694, 3],
+  ])("at %s kW yields %s l/h and a %s K spread", (loadKw, flowLph, spreadK) => {
+    const state = engine.computeState({
+      ...DEFAULTS,
+      ambientTempC: DEFAULTS.stdOutdoorTempC,
+      buildingHeatLoadAtStdKw: loadKw,
+      primarySpreadK: 3,
+      heatingFlowAt150mbarLph: 1100,
+    });
+
+    expect(state.flows.primaryMassFlow * 3600).toBeCloseTo(flowLph, 3);
+    expect(state.temps.primaryFlowTempC - state.temps.primaryReturnTempC)
+      .toBeCloseTo(spreadK, 3);
   });
 });
