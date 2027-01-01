@@ -919,15 +919,15 @@
       ]
     },
     "_pages/Metrics.md": {
-      "fingerprint": "5d2c6b7eedf959837b2d9db5577052007fed92b7f9c02827cd6e854a17ebf079",
-      "sourceHash": "f960052390ed30d833332a6320c1ba690e6e0b8a695fc77b2ddc74cb62ed2bdc",
+      "fingerprint": "59843779314a24c3642d0898eba6e6121967bcc85c65d2bde1c00959875f6013",
+      "sourceHash": "2c8d4e49b4320f7b8d947f85c77fcfd2ae8e1fd6cba4fde66487c9fa0b93f2ea",
       "target": "_en_pages/Metrics.md",
       "frontMatterSourceHash": "bd9b7455f1e8c1ef7f1d9222ecd7ba2faaa3e8fd8c326aca8330ed262fad711e",
       "bodyBlockSourceHashes": [
-        "d807b516b8bafde8eed8be6f750a532cce847f9c2094f96a17ba013e8f8f9d68",
+        "44bd2857e5c468bb7b39ddcc413b228f9ee45807f5a914daa3aba686bbafef63",
         "78e76c0bbd6f649f09a9874bcdfff5698d9e0a07500569de1c43cd4d8edc1fed",
         "c82193f71c5da4f2eefb4e52606e1a6b9ba0125d9f8a1b0608480a5c5a4e9468",
-        "26d76ebfed970a81dedd808a456388208d7cc40cbe6eb0ce62a11abd4effa1ab"
+        "e60fc7bd512b3c0a1b7dae34bc5927e923234e3df31fd7c60ad8aee335af7f5b"
       ]
     },
     "_pages/Simulator.md": {
